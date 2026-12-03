@@ -4,7 +4,7 @@ Keyword search over 2,816 Vietnamese medical articles from [MSD Manuals](https:/
 
 This is the public version of the search prototype I built during my 2024 AI engineering internship at FPT. Every number below is measured in this repo, against public baselines, and can be reproduced with one command.
 
-> **About this version:** the original 2024 prototype is kept in [`legacy/cur.py`](legacy/cur.py). The package, the inverted index and the benchmark in this repo are a 2026 rebuild, written with AI coding assistance (Claude Code) and directed and reviewed by me. In 2024 the prototype performed about the same as the original-method results below: the "linear scan (original)" latency rows and the "syllables, no segmentation" quality rows, which re-measure its method in 2026.
+> **About this version:** the original 2024 prototype is kept in [`legacy/cur.py`](legacy/cur.py). The package, the inverted index and the benchmark in this repo are a 2026 rebuild, written with AI coding assistance (Claude Code) and directed and reviewed by me. In 2024 the prototype performed about the same as the original-method results below: the "linear scan (original)" latency rows and the "VnCoreNLP + POS filter (pipeline)" quality rows, which re-measure its method in 2026.
 
 ## Results at a glance
 
