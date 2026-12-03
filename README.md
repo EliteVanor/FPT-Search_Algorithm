@@ -2,9 +2,9 @@
 
 Keyword search over 2,816 Vietnamese medical articles from [MSD Manuals](https://www.msdmanuals.com/vi/professional) (professional edition). It segments Vietnamese queries into words with VnCoreNLP, ranks articles with a TF-IDF keyword-coverage heuristic, and includes an offline benchmark for ranking quality and latency.
 
-This is the public version of the search prototype I built during my 2024 AI engineering internship at FPT. The latency and accuracy figures on my resume were measured against FPT's internal search system, which can't be published. Every number below is measured in this repo, against public baselines, and can be reproduced with one command.
+This is the public version of the search prototype I built during my 2024 AI engineering internship at FPT. Every number below is measured in this repo, against public baselines, and can be reproduced with one command.
 
-> **About this version:** the original 2024 prototype is kept in [`legacy/cur.py`](legacy/cur.py). The package, the inverted index and the benchmark in this repo are a 2026 rebuild, written with AI coding assistance (Claude Code) and directed and reviewed by me. The numbers below measure the 2026 rebuild, not the 2024 internship work.
+> **About this version:** the original 2024 prototype is kept in [`legacy/cur.py`](legacy/cur.py). The package, the inverted index and the benchmark in this repo are a 2026 rebuild, written with AI coding assistance (Claude Code) and directed and reviewed by me. In 2024 the prototype performed about the same as the original-method results below: the "linear scan (original)" latency rows and the "syllables, no segmentation" quality rows, which re-measure its method in 2026.
 
 ## Results at a glance
 
