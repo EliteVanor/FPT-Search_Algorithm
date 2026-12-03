@@ -179,7 +179,7 @@ tests/
 ## Contributors
 
 - **Khoi Bui** ([@EliteVanor](https://github.com/EliteVanor))
-- **TODO: partner name** (TODO: GitHub handle)
+- **Duc Anh Nguyen**
 
 Both contributors worked across the whole project: data collection, Vietnamese text processing, the ranking heuristic and evaluation.
 
