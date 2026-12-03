@@ -4,6 +4,8 @@ Keyword search over 2,816 Vietnamese medical articles from [MSD Manuals](https:/
 
 This is the public version of the search prototype I built during my 2024 AI engineering internship at FPT. The latency and accuracy figures on my resume were measured against FPT's internal search system, which can't be published. Every number below is measured in this repo, against public baselines, and can be reproduced with one command.
 
+> **About this version:** the original 2024 prototype is kept in [`legacy/cur.py`](legacy/cur.py). The package, the inverted index and the benchmark in this repo are a 2026 rebuild, written with AI coding assistance (Claude Code) and directed and reviewed by me. The numbers below measure the 2026 rebuild, not the 2024 internship work.
+
 ## Results at a glance
 
 | What | Result |
@@ -148,7 +150,7 @@ VnCoreNLP segmentation is the slowest step in an interactive search. Starting th
 
 ## What changed from the 2024 prototype
 
-The original script is kept in [`legacy/cur.py`](legacy/cur.py) for reference.
+These changes were made in the 2026 rebuild, with AI coding assistance. The original script is kept in [`legacy/cur.py`](legacy/cur.py) for reference.
 
 | Prototype | Now |
 |---|---|
