@@ -1,0 +1,190 @@
+{
+  "corpus": {
+    "documents": 2816,
+    "queries": 2816,
+    "vocabulary": {
+      "heading": 3968,
+      "body": 3287
+    }
+  },
+  "relevance": [
+    {
+      "field": "heading",
+      "ranker": "coverage-index",
+      "queries": 2816,
+      "mrr": 0.9722,
+      "recall_at_1": 0.957,
+      "recall_at_10": 0.9904,
+      "ndcg_at_10": 0.9766,
+      "no_match": 0.0032
+    },
+    {
+      "field": "heading",
+      "ranker": "bm25",
+      "queries": 2816,
+      "mrr": 0.972,
+      "recall_at_1": 0.9567,
+      "recall_at_10": 0.9904,
+      "ndcg_at_10": 0.9765,
+      "no_match": 0.0032
+    },
+    {
+      "field": "body",
+      "ranker": "coverage-index",
+      "queries": 2816,
+      "mrr": 0.7456,
+      "recall_at_1": 0.6392,
+      "recall_at_10": 0.9268,
+      "ndcg_at_10": 0.7883,
+      "no_match": 0.0135
+    },
+    {
+      "field": "body",
+      "ranker": "bm25",
+      "queries": 2816,
+      "mrr": 0.8016,
+      "recall_at_1": 0.7369,
+      "recall_at_10": 0.908,
+      "ndcg_at_10": 0.8254,
+      "no_match": 0.0135
+    }
+  ],
+  "segmentation": [
+    {
+      "field": "heading",
+      "query_processing": "syllables, no segmentation",
+      "queries": 2816,
+      "mrr": 0.9723,
+      "recall_at_1": 0.957,
+      "recall_at_10": 0.9922,
+      "ndcg_at_10": 0.9771,
+      "no_match": 0.0021
+    },
+    {
+      "field": "heading",
+      "query_processing": "dictionary longest-match",
+      "queries": 2816,
+      "mrr": 0.971,
+      "recall_at_1": 0.9553,
+      "recall_at_10": 0.9901,
+      "ndcg_at_10": 0.9756,
+      "no_match": 0.0028
+    },
+    {
+      "field": "heading",
+      "query_processing": "VnCoreNLP, no POS filter",
+      "queries": 2816,
+      "mrr": 0.9736,
+      "recall_at_1": 0.9581,
+      "recall_at_10": 0.9915,
+      "ndcg_at_10": 0.9779,
+      "no_match": 0.0025
+    },
+    {
+      "field": "heading",
+      "query_processing": "VnCoreNLP + POS filter (pipeline)",
+      "queries": 2816,
+      "mrr": 0.9722,
+      "recall_at_1": 0.957,
+      "recall_at_10": 0.9904,
+      "ndcg_at_10": 0.9766,
+      "no_match": 0.0032
+    },
+    {
+      "field": "body",
+      "query_processing": "syllables, no segmentation",
+      "queries": 2816,
+      "mrr": 0.7093,
+      "recall_at_1": 0.5962,
+      "recall_at_10": 0.9087,
+      "ndcg_at_10": 0.7553,
+      "no_match": 0.0092
+    },
+    {
+      "field": "body",
+      "query_processing": "dictionary longest-match",
+      "queries": 2816,
+      "mrr": 0.7501,
+      "recall_at_1": 0.6442,
+      "recall_at_10": 0.9286,
+      "ndcg_at_10": 0.7922,
+      "no_match": 0.0117
+    },
+    {
+      "field": "body",
+      "query_processing": "VnCoreNLP, no POS filter",
+      "queries": 2816,
+      "mrr": 0.7508,
+      "recall_at_1": 0.6456,
+      "recall_at_10": 0.9286,
+      "ndcg_at_10": 0.7927,
+      "no_match": 0.0128
+    },
+    {
+      "field": "body",
+      "query_processing": "VnCoreNLP + POS filter (pipeline)",
+      "queries": 2816,
+      "mrr": 0.7456,
+      "recall_at_1": 0.6392,
+      "recall_at_10": 0.9268,
+      "ndcg_at_10": 0.7883,
+      "no_match": 0.0135
+    }
+  ],
+  "latency": [
+    {
+      "field": "heading",
+      "ranker": "coverage-linear-scan",
+      "queries": 2812,
+      "mean_ms": 2.0828,
+      "p50_ms": 2.0836,
+      "p95_ms": 2.4565
+    },
+    {
+      "field": "heading",
+      "ranker": "coverage-index",
+      "queries": 2812,
+      "mean_ms": 0.1095,
+      "p50_ms": 0.0696,
+      "p95_ms": 0.3545
+    },
+    {
+      "field": "heading",
+      "ranker": "bm25",
+      "queries": 2812,
+      "mean_ms": 0.0848,
+      "p50_ms": 0.0542,
+      "p95_ms": 0.2708
+    },
+    {
+      "field": "body",
+      "ranker": "coverage-linear-scan",
+      "queries": 2812,
+      "mean_ms": 29.3391,
+      "p50_ms": 29.3262,
+      "p95_ms": 34.6394
+    },
+    {
+      "field": "body",
+      "ranker": "coverage-index",
+      "queries": 2812,
+      "mean_ms": 0.655,
+      "p50_ms": 0.6605,
+      "p95_ms": 1.3424
+    },
+    {
+      "field": "body",
+      "ranker": "bm25",
+      "queries": 2812,
+      "mean_ms": 0.5775,
+      "p50_ms": 0.5425,
+      "p95_ms": 1.3085
+    }
+  ],
+  "environment": {
+    "python": "3.13.18",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "runtime_s": 313.6
+  }
+}
